@@ -11,21 +11,24 @@ Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner".
 
 ## Links to documentation and tools
 
-##### Video 1: 
+##### Video 1: https://www.youtube.com/watch?v=ikBlhX-erSw
+Chatgpt
 
-##### Other Links: 
-
-##### AI GPTs used
 
 ## Steps I followed
-1. Write the steps you followed here.  This way you can keep track of where you might have messed up if the project does not work. 
-
+1. installed Arduino ide
+2. Installed the Esp32 board package by first going to file the prefrences, Additional board manager url, copy and pasted the url then finally the board started to install.
+3. Install the esp32 package by first opening the board manager then typed esp32 in the search bar and installed the one by espressif systems.
+4. made sure to select the esp32 device i was working with by going to tools then board then esp32 then selecting the right board, finally went to tools, port, and then selecting the port my device was connected to.
+5. Uploaded the blink sketch to make sure my system was all set up.
+6. Once the setup was successful I began to execute the "Wfifscanner" Sketch by clicking file, hovering over examples and scrolled down until i saw wifi then pressed on it and clicked wifiscan.
+7. Launched the sketch
+8. Then went to open the serial monitor by pressing tools, then selecting serial monitor and i adjusted the baud rate to 115200 to begin the scan and get the output.
 ## Problems and Solutions
 Note your problems or errors here.  Google any error you may come across, and not what you tried (even if it does not work), and what was the final answer. Document your errors and solutions that worked for you.  
 
-**Problem:** E (485) camera: Camera probe failed with error 0x105(ESP_ERR_NOT_FOUND)
-Camera init failed with error 0x105
-**Solution:**
+**Problem:** The blink sketch didnt work due to the pins being incorrect 
+**Solution:** switched the pin to 2 and it worked out
 
 ### Example Problem
 **Problem:** Arduino code will not load on ESP32 Cam.
