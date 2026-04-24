@@ -2,7 +2,7 @@
 Project: ESP32 XXXXXXXX
 
 ## Purpose
-Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner". 
+setting up camera software on esp32. 
 
 ## Equipment
 * [ESP32Cam](https://www.amazon.com/Aideepen-ESP32-CAM-Bluetooth-ESP32-CAM-MB-Arduino/dp/B08P2578LV/ref=sr_1_3?crid=4FY0ECFW0ZX7&keywords=ESP32+Cam&qid=1678902050&sprefix=esp32+cam%2Caps%2C240&sr=8-3)
@@ -11,24 +11,23 @@ Set up ESP32 and Arduino enviornment. Execute sketch " Wifiscanner".
 
 ## Links to documentation and tools
 
-##### Video 1: https://www.youtube.com/watch?v=ikBlhX-erSw
+##### Video 1: https://www.youtube.com/watch?v=4inE-n6kXSE&t=434s
 Chatgpt
 
 
 ## Steps I followed
-1. installed Arduino ide
-2. Installed the Esp32 board package by first going to file the prefrences, Additional board manager url, copy and pasted the url then finally the board started to install.
-3. Install the esp32 package by first opening the board manager then typed esp32 in the search bar and installed the one by espressif systems.
-4. made sure to select the esp32 device i was working with by going to tools then board then esp32 then selecting the right board, finally went to tools, port, and then selecting the port my device was connected to.
-5. Uploaded the blink sketch to make sure my system was all set up.
-6. Once the setup was successful I began to execute the "Wfifscanner" Sketch by clicking file, hovering over examples and scrolled down until i saw wifi then pressed on it and clicked wifiscan.
+1. Installed the Esp32 board package by first going to file the prefrences, Additional board manager url, copy and pasted the url then finally the board started to install.
+2. Install the esp32 package by first opening the board manager then typed esp32 in the search bar and installed the one by espressif systems.
+3. made sure to select the esp32 device i was working with by going to tools then board then esp32 then selecting the right board, finally went to tools, port, and then selecting the port my device was connected to.
+5. Uploaded the camera webserver sketch when everything was set up.
+6. Once the setup was successful I began to execute the "CameraWebserver" Sketch by clicking file, hovering over examples and scrolled down until i saw esp32 then camera, then camerawebserver.
 7. Launched the sketch
 8. Then went to open the serial monitor by pressing tools, then selecting serial monitor and i adjusted the baud rate to 115200 to begin the scan and get the output.
 ## Problems and Solutions
 Note your problems or errors here.  Google any error you may come across, and not what you tried (even if it does not work), and what was the final answer. Document your errors and solutions that worked for you.  
 
-**Problem:** The blink sketch didnt work due to the pins being incorrect 
-**Solution:** switched the pin to 2 and it worked out
+**Problem:** At first i didnt have the proper camera model in the code, as well as had a library that was too recent  
+**Solution:** Double checked to rewrite the correct camera model in the code and lowered the version of the library to version 2.0.17
 
 ### Example Problem
 **Problem:** Arduino code will not load on ESP32 Cam.
